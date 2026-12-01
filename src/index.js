@@ -6,6 +6,15 @@
 
 const GRUPO_POR_DEFEITO = '203312840646329545'; // MailerLite: "6. Conversação semanal"
 
+
+// Páginas retiradas: os cursos de Natal saíram do site em dez/2026.
+// Redireccionar em vez de deixar 404, para não perder quem chega por links antigos.
+const REDIRECIONAMENTOS = {
+  '/christmas-courses': '/services',
+  '/pt/cursos-de-natal': '/pt/services',
+  '/fr/cours-de-noel': '/fr/services',
+};
+
 function json(status, body) {
   return new Response(JSON.stringify(body), {
     status,
@@ -105,6 +114,10 @@ async function inscricao(request, env, ctx) {
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    const caminho = url.pathname.replace(/\/$/, '') || '/';
+    if (REDIRECIONAMENTOS[caminho]) {
+      return Response.redirect(url.origin + REDIRECIONAMENTOS[caminho], 301);
+    }
     if (url.pathname === '/api/signup') {
       if (request.method === 'POST') return inscricao(request, env, ctx);
       return json(405, { ok: false, code: 'method' });
