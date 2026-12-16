@@ -2218,3 +2218,18 @@ button.text-link {
   color: #fff;
   background: linear-gradient(to top, rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0));
 }
+
+/* Aviso de aumento de preços (Janeiro de 2027) */
+.price-note {
+  margin-top: 1.25rem;
+  padding: 0.875rem 1.125rem;
+  border-left: 3px solid var(--accent);
+  background: var(--band);
+  border-radius: 6px;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+.price-note a {
+  font-weight: 600;
+}
