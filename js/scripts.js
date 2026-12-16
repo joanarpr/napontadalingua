@@ -28,7 +28,7 @@ window.addEventListener("DOMContentLoaded", () => {
           "5-lesson pack: €80 (valid 6 weeks)",
           "10-lesson pack: €150 (valid 3 months)"
         ],
-        note: "Prices will increase in January 2027.",
+        note: "Prices will increase on 1 January 2027.",
         cta: "Book your lesson now"
       },
       pt: {
@@ -39,7 +39,7 @@ window.addEventListener("DOMContentLoaded", () => {
           "Pack de 5 aulas: 80 € (válido 6 semanas)",
           "Pack de 10 aulas: 150 € (válido 3 meses)"
         ],
-        note: "Os preços vão aumentar em Janeiro de 2027.",
+        note: "Os preços vão aumentar a 1 de janeiro de 2027.",
         cta: "Marque já a sua aula"
       },
       fr: {
@@ -50,7 +50,7 @@ window.addEventListener("DOMContentLoaded", () => {
           "Pack de 5 cours : 80 € (valable 6 semaines)",
           "Pack de 10 cours : 150 € (valable 3 mois)"
         ],
-        note: "Les prix augmenteront en janvier 2027.",
+        note: "Les prix augmenteront le 1er janvier 2027.",
         cta: "Réservez votre cours dès maintenant"
       }
     },
@@ -142,7 +142,7 @@ window.addEventListener("DOMContentLoaded", () => {
           "Two lessons a week, in the five weeks before the exam",
           "Includes exam simulations"
         ],
-        note: "Prices will increase in January 2027.",
+        note: "Prices will increase on 1 January 2027.",
         cta: "Book your lesson now"
       },
       pt: {
@@ -152,7 +152,7 @@ window.addEventListener("DOMContentLoaded", () => {
           "Duas aulas por semana, nas cinco semanas antes do exame",
           "Inclui simulações de exame"
         ],
-        note: "Os preços vão aumentar em Janeiro de 2027.",
+        note: "Os preços vão aumentar a 1 de janeiro de 2027.",
         cta: "Marque já a sua aula"
       },
       fr: {
@@ -162,7 +162,7 @@ window.addEventListener("DOMContentLoaded", () => {
           "Deux cours par semaine, pendant les cinq semaines avant l'examen",
           "Comprend des examens blancs"
         ],
-        note: "Les prix augmenteront en janvier 2027.",
+        note: "Les prix augmenteront le 1er janvier 2027.",
         cta: "Réservez votre cours dès maintenant"
       }
     }
