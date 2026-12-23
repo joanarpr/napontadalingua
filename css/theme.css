@@ -2231,5 +2231,16 @@ button.text-link {
   color: var(--ink-soft);
 }
 .price-note a {
-  font-weight: 600;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 700;
+  letter-spacing: inherit;
+  text-transform: none;
+  padding-bottom: 0;
+  color: var(--accent);
+  border-bottom: 1px solid var(--accent);
+}
+
+.price-note a:hover {
+  color: var(--accent-hover);
 }
