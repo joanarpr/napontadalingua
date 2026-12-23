@@ -2237,10 +2237,10 @@ button.text-link {
   letter-spacing: inherit;
   text-transform: none;
   padding-bottom: 0;
-  color: var(--accent);
-  border-bottom: 1px solid var(--accent);
+  color: var(--accent-hover);
+  border-bottom: 1px solid var(--accent-hover);
 }
 
 .price-note a:hover {
-  color: var(--accent-hover);
+  color: var(--accent);
 }
