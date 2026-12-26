@@ -2244,3 +2244,11 @@ button.text-link {
 .price-note a:hover {
   color: var(--accent);
 }
+
+/* Legenda de imagem gerada por IA */
+.image-note {
+  margin: -1.75rem 0 2.5rem;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--ink-muted);
+}
