@@ -2331,3 +2331,14 @@ button.text-link {
     padding: 56px var(--gutter);
   }
 }
+
+/* Link de descarregamento nos cartões de recursos (o .text-link é branco por definição) */
+.resource-item .text-link {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+}
+.resource-item .text-link:hover,
+.resource-item .text-link:focus-visible {
+  color: var(--accent-hover);
+  border-bottom-color: var(--accent-hover);
+}
