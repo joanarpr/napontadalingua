@@ -2342,3 +2342,14 @@ button.text-link {
   color: var(--accent-hover);
   border-bottom-color: var(--accent-hover);
 }
+
+
+/* O eyebrow dentro da faixa herdava o max-width dos parágrafos e ficava desalinhado */
+.resources-band .eyebrow {
+  max-width: none;
+}
+
+/* Cartão dos recursos na grelha dos services, em largura total */
+.service-card-resources {
+  grid-column: 1 / -1;
+}
