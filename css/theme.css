@@ -2252,3 +2252,82 @@ button.text-link {
   line-height: 1.5;
   color: var(--ink-muted);
 }
+
+
+/* =========================
+   Recursos
+   ========================= */
+
+.resources-band {
+  background: var(--band);
+  padding: 72px var(--gutter);
+  text-align: center;
+}
+
+.resources-band-inner {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.resources-band .eyebrow {
+  display: block;
+  margin: 0 0 0.75rem;
+}
+
+.resources-band h2 {
+  font-family: "Raleway", sans-serif;
+  font-size: clamp(1.7rem, 3vw, 40px);
+  font-weight: 200;
+  line-height: 1.16;
+  color: var(--ink);
+  margin: 0 0 1rem;
+}
+
+.resources-band p {
+  font-size: 17px;
+  line-height: 1.85;
+  color: var(--ink-soft);
+  margin: 0 auto 1.5rem;
+  max-width: 36rem;
+}
+
+.resource-list {
+  list-style: none;
+  margin: 2rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.resource-item {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1.5rem 1.6rem;
+}
+
+.resource-kind {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin: 0 0 0.4rem;
+}
+
+.resource-item h3 {
+  font-family: "Lora", serif;
+  font-size: 21px;
+  color: var(--ink);
+  margin: 0 0 0.5rem;
+}
+
+.resource-item p:not(.resource-kind) {
+  margin: 0 0 0.75rem;
+}
+
+@media (max-width: 575.98px) {
+  .resources-band {
+    padding: 56px var(--gutter);
+  }
+}
