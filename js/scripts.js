@@ -23,35 +23,26 @@ window.addEventListener("DOMContentLoaded", () => {
       en: {
         title: "European Portuguese Lessons Online",
         lines: [
-          "€20 / 50-min lesson",
-          "€18/lesson when the month is paid in advance",
-          "5-lesson pack: €80 (valid 6 weeks)",
-          "10-lesson pack: €150 (valid 3 months)"
+          "€25 / 50-min lesson",
+          "5-lesson pack: €110 (valid 6 weeks)",
+          "10-lesson pack: €200 (valid 3 months)"
         ],
-        note: "Prices will increase on 1 January 2027.",
-        cta: "Book your lesson now"
       },
       pt: {
         title: "Aulas de português europeu online",
         lines: [
-          "20 € / aula de 50 min",
-          "18 €/aula com o mês pago adiantado",
-          "Pack de 5 aulas: 80 € (válido 6 semanas)",
-          "Pack de 10 aulas: 150 € (válido 3 meses)"
+          "25 € / aula de 50 min",
+          "Pack de 5 aulas: 110 € (válido 6 semanas)",
+          "Pack de 10 aulas: 200 € (válido 3 meses)"
         ],
-        note: "Os preços vão aumentar a 1 de janeiro de 2027.",
-        cta: "Marque já a sua aula"
       },
       fr: {
         title: "Cours de portugais européen en ligne",
         lines: [
-          "20 € / cours de 50 min",
-          "18 €/cours avec le mois payé d'avance",
-          "Pack de 5 cours : 80 € (valable 6 semaines)",
-          "Pack de 10 cours : 150 € (valable 3 mois)"
+          "25 € / cours de 50 min",
+          "Pack de 5 cours : 110 € (valable 6 semaines)",
+          "Pack de 10 cours : 200 € (valable 3 mois)"
         ],
-        note: "Les prix augmenteront le 1er janvier 2027.",
-        cta: "Réservez votre cours dès maintenant"
       }
     },
     translation: {
@@ -138,32 +129,26 @@ window.addEventListener("DOMContentLoaded", () => {
       en: {
         title: "CIPLE A2 Preparation",
         lines: [
-          "CIPLE A2 preparation: 10 lessons, €150",
+          "CIPLE A2 preparation: 10 lessons, €200",
           "Two lessons a week, in the five weeks before the exam",
           "Includes exam simulations"
         ],
-        note: "Prices will increase on 1 January 2027.",
-        cta: "Book your lesson now"
       },
       pt: {
         title: "Preparação CIPLE A2",
         lines: [
-          "Preparação CIPLE A2: 10 aulas, 150 €",
+          "Preparação CIPLE A2: 10 aulas, 200 €",
           "Duas aulas por semana, nas cinco semanas antes do exame",
           "Inclui simulações de exame"
         ],
-        note: "Os preços vão aumentar a 1 de janeiro de 2027.",
-        cta: "Marque já a sua aula"
       },
       fr: {
         title: "Préparation CIPLE A2",
         lines: [
-          "Préparation CIPLE A2 : 10 cours, 150 €",
+          "Préparation CIPLE A2 : 10 cours, 200 €",
           "Deux cours par semaine, pendant les cinq semaines avant l'examen",
           "Comprend des examens blancs"
         ],
-        note: "Les prix augmenteront le 1er janvier 2027.",
-        cta: "Réservez votre cours dès maintenant"
       }
     }
   };
